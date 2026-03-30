@@ -1,0 +1,49 @@
+{
+  "company": {
+    "name": "Vesta Mebel",
+    "description": "Качественная мебель для бизнеса с 2009 года",
+    "founded": 2009,
+    "experience": 15
+  },
+  "contacts": [
+    {
+      "type": "phone",
+      "title": "Телефон",
+      "value": "+7 999 999 99 99",
+      "link": "tel:+79999999999",
+      "icon": "fas fa-phone"
+    },
+    {
+      "type": "address_production",
+      "title": "Производство",
+      "value": "Красноярск, ул. Академика Кириенского, 1",
+      "icon": "fas fa-map-marker-alt"
+    },
+    {
+      "type": "address_showroom",
+      "title": "Шоу-рум",
+      "value": "Красноярск, ул. Вавилова, 1, строение 49",
+      "icon": "fas fa-store"
+    },
+    {
+      "type": "schedule",
+      "title": "Режим работы",
+      "value": "Ежедневно с 10:00 до 20:00\nВоскресенье - выходной",
+      "icon": "fas fa-clock"
+    }
+  ],
+  "social": [
+    {
+      "name": "WhatsApp",
+      "url": "https://wa.me/79999999999",
+      "icon": "fab fa-whatsapp"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://t.me/vestamebel",
+      "icon": "fab fa-telegram"
+    }
+  ],
+  "email": "info@vestamebel.ru",
+  "website": "https://vestamebel.ru"
+}

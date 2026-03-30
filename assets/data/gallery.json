@@ -1,0 +1,165 @@
+{
+  "categories": [
+    {
+      "id": "sofas",
+      "name": "Диваны",
+      "folder": "sofas",
+      "items": [
+        {
+          "id": "sofa-01",
+          "title": "Классический диван",
+          "description": "Элегантный диван для ресторанов и кафе",
+          "image": "assets/images/gallery/sofa-01.jpg",
+          "price": "от 35 000 руб."
+        },
+        {
+          "id": "sofa-02",
+          "title": "Современный диван",
+          "description": "Стильное решение для современных заведений",
+          "image": "assets/images/gallery/sofa-02.jpg",
+          "price": "от 40 000 руб."
+        },
+        {
+          "id": "sofa-03",
+          "title": "Угловой диван",
+          "description": "Просторный диван для зон отдыха в офисах",
+          "image": "assets/images/gallery/sofa-03.jpeg",
+          "price": "от 55 000 руб."
+        },
+        {
+          "id": "sofa-04",
+          "title": "Компактный диван",
+          "description": "Идеальное решение для небольших кафе",
+          "image": "assets/images/gallery/sofa-04.jpg",
+          "price": "от 28 000 руб."
+        }
+      ]
+    },
+    {
+      "id": "modular",
+      "name": "Модульная мебель",
+      "folder": "modular",
+      "items": [
+        {
+          "id": "modular-01",
+          "title": "Модульный диван",
+          "description": "Трансформируемая мебель для гибкой планировки заведения",
+          "image": "assets/images/gallery/modular-01.png",
+          "price": "от 45 000 руб."
+        },
+        {
+          "id": "modular-02",
+          "title": "Модульная система",
+          "description": "Гибкое решение для ресторанов и кафе",
+          "image": "assets/images/gallery/modular-02.jpg",
+          "price": "от 50 000 руб."
+        },
+        {
+          "id": "modular-03",
+          "title": "Модульный комплект",
+          "description": "Полный набор мебели для коммерческих помещений",
+          "image": "assets/images/gallery/modular-03.png",
+          "price": "от 65 000 руб."
+        },
+        {
+          "id": "modular-04",
+          "title": "Модульная секция",
+          "description": "Отдельные элементы для создания уникальной планировки",
+          "image": "assets/images/gallery/modular-04.jpg",
+          "price": "от 25 000 руб."
+        },
+        {
+          "id": "modular-05",
+          "title": "Модульный угол",
+          "description": "Угловой элемент для оптимизации пространства заведения",
+          "image": "assets/images/gallery/modular-05.jpg",
+          "price": "от 30 000 руб."
+        },
+        {
+          "id": "modular-06",
+          "title": "Модульная конфигурация",
+          "description": "Готовая конфигурация для быстрого запуска бизнеса",
+          "image": "assets/images/gallery/modular-06.png",
+          "price": "от 55 000 руб."
+        }
+      ]
+    },
+    {
+      "id": "poufs",
+      "name": "Пуфы",
+      "folder": "poufs",
+      "items": [
+        {
+          "id": "pouf-01",
+          "title": "Классический пуф",
+          "description": "Дополнительные места для посетителей",
+          "image": "assets/images/gallery/pouf-01.jpg",
+          "price": "от 8 000 руб."
+        },
+        {
+          "id": "pouf-02",
+          "title": "Дизайнерский пуф",
+          "description": "Стильный акцент в интерьере заведения",
+          "image": "assets/images/gallery/pouf-02.jpg",
+          "price": "от 12 000 руб."
+        },
+        {
+          "id": "pouf-03",
+          "title": "Мягкий пуф",
+          "description": "Комфортное дополнение к диванной зоне",
+          "image": "assets/images/gallery/pouf-03.jpg",
+          "price": "от 10 000 руб."
+        },
+        {
+          "id": "pouf-04",
+          "title": "Модульный пуф",
+          "description": "Пуф из модульной коллекции для HoReCa",
+          "image": "assets/images/gallery/pouf-04.jpg",
+          "price": "от 9 000 руб."
+        },
+        {
+          "id": "pouf-05",
+          "title": "Компактный пуф",
+          "description": "Оптимальное решение для небольших заведений",
+          "image": "assets/images/gallery/pouf-05.jpg",
+          "price": "от 7 000 руб."
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "name": "Столы",
+      "folder": "tables",
+      "items": [
+        {
+          "id": "table-01",
+          "title": "Обеденный стол",
+          "description": "Прочный стол для ресторанов и кафе",
+          "image": "assets/images/gallery/table-01.jpg",
+          "price": "от 18 000 руб."
+        },
+        {
+          "id": "table-02",
+          "title": "Кофейный столик",
+          "description": "Элегантный столик для лаунж-зон",
+          "image": "assets/images/gallery/table-02.jpg",
+          "price": "от 12 000 руб."
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "Системы хранения",
+      "folder": "storage",
+      "items": [
+        {
+          "id": "storage-01",
+          "title": "Стеллаж",
+          "description": "Функциональная система хранения для офисов и магазинов",
+          "image": "assets/images/gallery/storage-01.png",
+          "price": "от 22 000 руб."
+        }
+      ]
+    }
+  ]
+}

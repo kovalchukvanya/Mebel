@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vesta Mebel - Мебель для бизнеса | Красноярск</title>
+    <meta name="description" content="Vesta Mebel - производство мебели для кафе, ресторанов, офисов в Красноярске. 15 лет опыта, собственное производство, работа под ключ.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/icons/logo.svg" alt="Vesta Mebel" class="logo">
+                <span class="logo-text">Vewwwwwwwwww</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Главная</a>
+                <a href="#services" class="nav-link">Услуги</a>
+                <a href="#gallery" class="nav-link">Каталог</a>
+                <a href="#about" class="nav-link">О нас</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+            </div>
+            
+            <div class="nav-controls">
+                <div class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-sun theme-icon" id="theme-icon"></i>
+                    <label class="switch">
+                        <input type="checkbox" id="theme-switcher">
+                        <span class="slider"></span>
+                    </label>
+                    <i class="fas fa-moon theme-icon"></i>
+                </div>
+                
+                <div class="burger" id="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('assets/images/slider/hero1.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('assets/images/slider/hero2.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('assets/images/slider/hero3.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('assets/images/slider/hero4.jpg');"></div>
+        </div>
+        
+        <div class="hero-overlay">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="hero-title">Мебель для бизнеса <span class="accent">под ключ</span></h1>
+                <p class="hero-subtitle">профессиональная мебель для ресторанов, баров, точек общественного питания и офисных помещений в Красноярске</p>
+                <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat">
+                        <span class="stat-number">15</span>
+                        <span class="stat-text">лет опыта</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-text">проектов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5</span>
+                        <span class="stat-text">дней изготовление</span>
+                    </div>
+                </div>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <button class="btn btn-primary" onclick="openModal('consultation')">Бесплатная консультация</button>
+                    <button class="btn btn-secondary" onclick="openModal('calculator')">Рассчитать стоимость</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <span>Прокрутите вниз</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Наши услуги</h2>
+                <p class="section-subtitle">Полный цикл производства мебели для вашего бизнеса</p>
+            </div>
+            
+            <div class="services-grid" id="services-grid">
+                <!-- Услуги будут загружены динамически из services.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Каталог мебели</h2>
+                <p class="section-subtitle">Широкий ассортимент мебели для любого бизнеса</p>
+            </div>
+            
+            <!-- Category Filter -->
+            <div class="gallery-filter" id="gallery-filter" data-aos="fade-up" data-aos-delay="200">
+                <!-- Фильтры будут загружены динамически из gallery.json -->
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Галерея будет загружена динамически из gallery.json -->
+            </div>
+            
+            <div class="gallery-more" data-aos="fade-up">
+                <button class="btn btn-outline" id="load-more-btn">Показать больше</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h2 class="section-title">Почему выбирают Vesta Mebel</h2>
+                    <p class="about-description">
+                        15 лет мы создаем качественную мебель для бизнеса в Красноярске. 
+                        Наше собственное производство позволяет контролировать качество 
+                        на каждом этапе и предлагать конкурентные цены.
+                    </p>
+                    
+                    <div class="advantages">
+                        <div class="advantage" data-aos="fade-up" data-aos-delay="100">
+                            <div class="advantage-icon">
+                                <img src="assets/images/icons/quality-icon.svg" alt="Качество">
+                            </div>
+                            <div class="advantage-content">
+                                <h4>Качественные материалы</h4>
+                                <p>Используем только надежные и проверенные материалы премиум-класса</p>
+                            </div>
+                        </div>
+                        
+                        <div class="advantage" data-aos="fade-up" data-aos-delay="200">
+                            <div class="advantage-icon">
+                                <img src="assets/images/icons/turnkey-icon.svg" alt="Под ключ">
+                            </div>
+                            <div class="advantage-content">
+                                <h4>Работа под ключ</h4>
+                                <p>От дизайн-проекта до установки - полный цикл производства</p>
+                            </div>
+                        </div>
+                        
+                        <div class="advantage" data-aos="fade-up" data-aos-delay="300">
+                            <div class="advantage-icon">
+                                <img src="assets/images/icons/reliability-icon.svg" alt="Надежность">
+                            </div>
+                            <div class="advantage-content">
+                                <h4>Надежность и долговечность</h4>
+                                <p>Наша мебель служит годами благодаря качественной сборке</p>
+                            </div>
+                        </div>
+                        
+                        <div class="advantage" data-aos="fade-up" data-aos-delay="400">
+                            <div class="advantage-icon">
+                                <img src="assets/images/icons/experience-icon.svg" alt="Опыт">
+                            </div>
+                            <div class="advantage-content">
+                                <h4>15 лет опыта</h4>
+                                <p>Богатый опыт работы с различными типами заведений</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image" data-aos="fade-left">
+                    <img src="assets/images/backgrounds/production-bg.jpg" alt="Производство Vesta Mebel">
+                    <div class="about-badge">
+                        <span class="badge-number">15</span>
+                        <span class="badge-text">лет на рынке</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Order Section -->
+    <section class="how-to-order">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Как заказать мебель</h2>
+                <p class="section-subtitle">Простой процесс от заявки до установки</p>
+            </div>
+            
+            <div class="steps">
+                <div class="step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h4>Консультация</h4>
+                        <p>Обсуждаем ваши потребности и предпочтения</p>
+                    </div>
+                </div>
+                
+                <div class="step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h4>Замер и дизайн</h4>
+                        <p>Выезжаем на объект, создаем дизайн-проект</p>
+                    </div>
+                </div>
+                
+                <div class="step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h4>Производство</h4>
+                        <p>Изготавливаем мебель на собственном производстве</p>
+                    </div>
+                </div>
+                
+                <div class="step" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h4>Доставка и установка</h4>
+                        <p>Доставляем и устанавливаем мебель в вашем помещении</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery & Warranty Section -->
+    <section class="delivery-warranty">
+        <div class="container">
+            <div class="info-cards">
+                <div class="info-card" data-aos="slide-up" data-aos-delay="100">
+                    <div class="info-icon">
+                        <img src="assets/images/icons/delivery-icon.svg" alt="Доставка">
+                    </div>
+                    <h3>Доставка</h3>
+                    <ul>
+                        <li>По Красноярску и краю</li>
+                        <li>По России транспортными компаниями</li>
+                        <li>Стоимость зависит от объема заказа</li>
+                        <li>Бережная упаковка</li>
+                    </ul>
+                </div>
+                
+                <div class="info-card" data-aos="slide-up" data-aos-delay="200">
+                    <div class="info-icon">
+                        <img src="assets/images/icons/warranty-icon.svg" alt="Гарантия">
+                    </div>
+                    <h3>Гарантия</h3>
+                    <ul>
+                        <li>6 месяцев гарантии</li>
+                        <li>Гарантийное обслуживание</li>
+                        <li>При негарантийном износе - только материалы</li>
+                        <li>Быстрое устранение дефектов</li>
+                    </ul>
+                </div>
+                
+                <div class="info-card" data-aos="slide-up" data-aos-delay="300">
+                    <div class="info-icon">
+                        <img src="assets/images/icons/contract-icon.svg" alt="Контракты">
+                    </div>
+                    <h3>Корпоративные контракты</h3>
+                    <ul>
+                        <li>Договоры на 3-6 лет</li>
+                        <li>Обслуживание и обновление</li>
+                        <li>Индивидуальные условия</li>
+                        <li>Работа с сетями</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Контакты</h2>
+                <p class="section-subtitle">Свяжитесь с нами удобным способом</p>
+            </div>
+            
+            <div class="contacts-content">
+                <div class="contact-info" id="contact-info" data-aos="fade-right">
+                    <!-- Контактная информация будет загружена динамически из contacts.json -->
+                </div>
+                
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <div class="contact-form">
+                        <h3>Оставьте заявку</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Телефон" required>
+                            </div>
+                            <div class="form-group">
+                                <select id="service" name="service" required>
+                                    <option value="">Выберите услугу</option>
+                                    <!-- Опции будут загружены динамически из services.json -->
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Сообщение" rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/icons/logo.svg" alt="Vesta Mebel">
+                        <span>Vesta Mebel</span>
+                    </div>
+                    <p>Качественная мебель для бизнеса с 2009 года</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#services">Дизайн-проект</a></li>
+                        <li><a href="#services">Производство</a></li>
+                        <li><a href="#services">Доставка</a></li>
+                        <li><a href="#services">Установка</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Каталог</h4>
+                    <ul>
+                        <li><a href="#gallery">Мягкая мебель</a></li>
+                        <li><a href="#gallery">Столы</a></li>
+                        <li><a href="#gallery">Стулья</a></li>
+                        <li><a href="#gallery">Корпусная мебель</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><a href="tel:+79999999999">+7 999 999 99 99</a></li>
+                        <li>Красноярск, ул. Академика Кириенского, 1</li>
+                        <li>Ежедневно 10:00-20:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Vesta Mebel. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="consultation" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Бесплатная консультация</h3>
+            <form class="modal-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Телефон" required>
+                <textarea placeholder="Опишите ваши потребности" rows="3"></textarea>
+                <button type="submit" class="btn btn-primary">Получить консультацию</button>
+            </form>
+        </div>
+    </div>
+    
+    <div id="calculator" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Рассчитать стоимость</h3>
+            <form class="modal-form">
+                <select required>
+                    <option value="">Тип мебели</option>
+                    <option value="soft">Мягкая мебель</option>
+                    <option value="tables">Столы</option>
+                    <option value="chairs">Стулья</option>
+                    <option value="sets">Мебельные группы</option>
+                </select>
+                <input type="number" placeholder="Количество" required>
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Телефон" required>
+                <button type="submit" class="btn btn-primary">Рассчитать</button>
+            </form>
+        </div>
+    </div>
+    
+    <div id="order" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Заказать мебель</h3>
+            <form class="modal-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Телефон" required>
+                <textarea placeholder="Описание заказа" rows="3"></textarea>
+                <button type="submit" class="btn btn-primary">Оформить заказ</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
